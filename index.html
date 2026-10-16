@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 	<meta charset="UTF-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<meta http-equiv="refresh" content="900">
 
 	<title>tideBH</title>
@@ -100,6 +100,9 @@
 		.always {
 			display: initial !important;
 		}
+		/* No viewport-fit=cover in the viewport meta: iOS 26+ draws a "Liquid Glass" blur over the top of
+		   a home-screen web app and paints the status bar in the header's color instead only when the page
+		   stays out of the status bar area. env(safe-area-inset-top) is then 0 (padding clamps to 0). */
 		.header {
   		overflow: hidden;
   		background-color: #32527b;
