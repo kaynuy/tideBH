@@ -1,0 +1,7 @@
+# tideBH: Cloudflare Pages project (static site in public/, no Functions, no bindings).
+# Only public/ is uploaded and served; the repo files at the root (README, ROADMAP, docs/,
+# zDONTdeploy/) never are. Same standard as rokouts, digins, digouts and nossaterra.
+# Was a Worker with static assets (wrangler.jsonc, assets dir ".") until 2026-12-13, which served the whole repo.
+name = "tidebh"
+pages_build_output_dir = "./public"
+compatibility_date = "2026-04-22"
