@@ -29,10 +29,16 @@ The link check found 36 local links, none broken. Under `wrangler pages dev`, th
 
 | # | Who | Step |
 | --- | --- | --- |
-| 1 | Rodrigo | Repo transferred to `kaynuy/tideBH`; Worker builds disconnected (2026-12-13) |
-| 2 | Rodrigo | Commit and push this change |
-| 3 | Rodrigo | Create the Pages project `tidebh` from `kaynuy/tideBH`, branch `main`, build settings blank (the output folder comes from `wrangler.toml`) |
-| 4 | Claude | Check `tidebh.pages.dev`: page, scripts, icons, repo files not served |
-| 5 | Rodrigo | Move the custom domain: remove `tidebh.kaynuy.com` from the Worker (Settings, Domains & Routes), add it to the Pages project (Custom domains) |
-| 6 | Claude | Check `tidebh.kaynuy.com` live |
-| 7 | Rodrigo | Delete the `tidebh` Worker once the Pages site is proven |
+| 1 | Rodrigo | ✅ Repo transferred to `kaynuy/tideBH`; Worker builds disconnected |
+| 2 | Rodrigo | ✅ Committed and pushed (`4368804`) |
+| 3 | Rodrigo | ✅ Created the Pages project `tidebh` from `kaynuy/tideBH`, branch `main`, build settings blank (the output folder comes from `wrangler.toml`) |
+| 4 | Claude | ✅ `tidebh.pages.dev`: page, scripts, icons 200; repo files fall back to the home page; NOAA data loads in Chrome |
+| 5 | Rodrigo | ✅ Moved the custom domain: remove `tidebh.kaynuy.com` from the Worker (Settings, Domains & Routes), add it to the Pages project (Custom domains) |
+| 6 | Claude | ✅ `tidebh.kaynuy.com` serves the Pages build after about 2 minutes of 522 while the new DNS record was set |
+| 7 | Rodrigo | ✅ Checked on the phone, then deleted the `tidebh` Worker |
+
+## Result
+
+Closed 2026-12-13. tideBH follows the same standard as the other apps: repo `kaynuy/tideBH`, Pages project
+`tidebh` built from `main`, only `public/` served. For the next move of this kind, the domain change costs about
+two minutes of downtime (error 522) between removing it from the Worker and the new DNS record taking effect.

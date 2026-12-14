@@ -13,7 +13,6 @@ the task's own document, `docs/tasks/t<n>_task_details.md`, linked from the task
 
 | Task ID | Title | Description | Gated By |
 | --- | --- | --- | --- |
-| 🔶 [T0](docs/tasks/t0_task_details.md) | Worker To Pages, Served Files Into Public | Repo moved to the `kaynuy` org; the Worker that served the whole repo becomes a Pages project serving only `public/`, as rokouts, digins, digouts and nossaterra | Rodrigo: Pages project, domain move, Worker removal |
 
 ## BACKLOG
 
@@ -28,3 +27,4 @@ the task's own document, `docs/tasks/t<n>_task_details.md`, linked from the task
 
 | Task ID | Title | Description | Completed |
 | --- | --- | --- | --- |
+| ✅ [T0](docs/tasks/t0_task_details.md) | Worker To Pages, Served Files Into Public | Closed 2026-12-13. Repo in the `kaynuy` org; Pages project `tidebh` serves only `public/` at `tidebh.kaynuy.com`, repo files no longer public, the Worker deleted; checked live and on the phone | 2026-12-13 |
